@@ -1,0 +1,22 @@
+{
+  "76561198000000001": {
+    "FAC_AEGIS": {
+      "helmet": "HELM_02",
+      "helmetSkin": "SKIN_GEAR_02",
+      "vest": "VEST_02",
+      "vestSkin": "SKIN_GEAR_01",
+      "weaponSkin": "SKIN_M4_02",
+      "preferredTank": "TANK_02",
+      "preferredIFV": "IFV_01"
+    },
+    "FAC_KESTREL": {
+      "helmet": "HELM_01",
+      "helmetSkin": "SKIN_GEAR_01",
+      "vest": "VEST_01",
+      "vestSkin": "SKIN_GEAR_01",
+      "weaponSkin": "SKIN_AK_02",
+      "preferredTank": "TANK_01",
+      "preferredIFV": "IFV_02"
+    }
+  }
+}
